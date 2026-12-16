@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Innboks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="mail-body is-loading" data-page="mail">
+  <!-- 00 - E-post: the invitation that starts the flow (a simplified email client) -->
+  <div class="mail-app">
+    <aside class="mail-sidebar" aria-label="Mapper">
+      <p class="mail-sidebar__brand">✉ E-post</p>
+      <ul>
+        <li class="is-active"><span>Innboks</span><span class="mail-count">1</span></li>
+        <li><span>Stjernemerket</span></li>
+        <li><span>Sendt</span></li>
+        <li><span>Utkast</span></li>
+        <li><span>Søppelpost</span></li>
+      </ul>
+    </aside>
+
+    <section class="mail-list" aria-label="Innboks">
+      <h1 class="mail-list__title">Innboks</h1>
+      <a class="mail-item is-unread is-open" href="#mail">
+        <span class="mail-item__from">EIER Boligvelger</span>
+        <span class="mail-item__time" data-bind="inviteTime"></span>
+        <span class="mail-item__subject">Nå er det din tur, <span data-bind="firstName"></span>! 🏡</span>
+        <span class="mail-item__preview">Du kan velge leilighet i <span data-bind="projectName"></span>…</span>
+      </a>
+      <div class="mail-item">
+        <span class="mail-item__from">EIER</span>
+        <span class="mail-item__time" data-bind="registeredShort"></span>
+        <span class="mail-item__subject">Kvittering: du står i køen</span>
+        <span class="mail-item__preview">Takk for at du meldte interesse for <span data-bind="projectName"></span>…</span>
+      </div>
+      <div class="mail-item">
+        <span class="mail-item__from">Kari Nordmann</span>
+        <span class="mail-item__time">30. nov.</span>
+        <span class="mail-item__subject">Middag på fredag?</span>
+        <span class="mail-item__preview">Hei! Har du lyst til å komme innom…</span>
+      </div>
+    </section>
+
+    <main class="mail-read" id="mail">
+      <header class="mail-read__head">
+        <h2 class="mail-read__subject">Nå er det din tur, <span data-bind="firstName"></span>! 🏡</h2>
+        <div class="mail-read__meta">
+          <span class="mail-avatar" aria-hidden="true">E</span>
+          <div>
+            <p><strong>EIER Boligvelger</strong> &lt;post@eier.no&gt;</p>
+            <p class="mail-muted">til meg · <span data-bind="inviteDateLong"></span></p>
+          </div>
+        </div>
+      </header>
+
+      <article class="mail-letter">
+        <div class="mail-letter__hero">
+          <svg class="mail__art" viewBox="0 0 400 340" role="img" aria-label="Illustrasjon av boligblokken">
+        <!-- clouds + sun -->
+        <ellipse cx="70" cy="50" rx="38" ry="14" fill="#fff" opacity=".6"/>
+        <ellipse cx="270" cy="20" rx="36" ry="13" fill="#fff" opacity=".6"/>
+        <circle cx="330" cy="40" r="26" fill="#fbe0d2"/>
+        <!-- ground -->
+        <ellipse cx="200" cy="300" rx="190" ry="30" fill="#a9cdb4"/>
+        <!-- building -->
+        <rect x="120" y="80" width="190" height="210" fill="#f6f1ea"/>
+        <rect x="270" y="80" width="30" height="210" fill="#dad0c2"/>
+        <rect x="114" y="74" width="196" height="10" rx="4" fill="#dad0c2"/>
+        <!-- left windows -->
+        <g fill="none" stroke-width="5">
+          <rect x="140" y="100" width="28" height="28" stroke="#e8d9cc"/>
+          <rect x="140" y="145" width="28" height="28" stroke="#cfe2d4" fill="#a9cdb4"/>
+          <rect x="140" y="190" width="28" height="28" stroke="#e07b3c"/>
+          <rect x="140" y="235" width="28" height="28" stroke="#dfeee3"/>
+        </g>
+        <!-- balconies -->
+        <g>
+          <g transform="translate(185 98)"><rect width="52" height="26" fill="none" stroke="#1f4a38" stroke-width="5"/><rect x="-8" y="22" width="68" height="12" fill="#a9cdb4"/></g>
+          <g transform="translate(185 143)"><rect width="52" height="26" fill="none" stroke="#1f4a38" stroke-width="5"/><rect x="-8" y="22" width="68" height="12" fill="#a9cdb4"/></g>
+          <g transform="translate(185 188)"><rect width="52" height="26" fill="none" stroke="#1f4a38" stroke-width="5"/><rect x="-8" y="22" width="68" height="12" fill="#a9cdb4"/></g>
+          <g transform="translate(185 233)"><rect width="52" height="26" fill="none" stroke="#1f4a38" stroke-width="5"/><rect x="-8" y="22" width="68" height="12" fill="#a9cdb4"/></g>
+        </g>
+        <!-- door -->
+        <rect x="200" y="272" width="22" height="22" fill="#a9cdb4" stroke="#1f4a38" stroke-width="4"/>
+        <!-- trees -->
+        <rect x="64" y="215" width="7" height="70" fill="#1f4a38"/>
+        <circle cx="68" cy="200" r="38" fill="#a9cdb4"/>
+        <rect x="336" y="235" width="7" height="55" fill="#1f4a38"/>
+        <circle cx="340" cy="222" r="30" fill="#a9cdb4"/>
+        <!-- path -->
+        <path d="M205 296 C 195 310, 230 318, 260 330" stroke="#e2efe5" stroke-width="14" fill="none" stroke-linecap="round"/>
+      </svg>
+        </div>
+
+        <div class="mail-letter__content">
+          <p class="eyebrow" data-bind="projectEyebrow"></p>
+          <h3 class="mail-letter__title">Velg ditt nye hjem til byggepris</h3>
+          <p>Hei <span data-bind="firstName"></span>,</p>
+          <p>Nå er det din tur! Du kan velge leilighet i <span data-bind="projectName"></span>. Velg dine <span data-bind="recommendedChoices"></span> favoritter innen <strong data-bind="deadlineDayTime"></strong>.</p>
+
+          <div class="savings-inline">
+            <span>I snitt</span>
+            <strong><span data-bind="savingsAvg"></span> under markedspris</strong>
+            <span>Ingen megler og ingen utbyggermargin.</span>
+          </div>
+
+          <div class="mail-facts">
+            <div><strong data-bind="unitCount"></strong><span>leiligheter</span></div>
+            <div><strong data-bind="moveInYear"></strong><span>innflytting</span></div>
+            <div><strong data-bind="deadlineShort"></strong><span>frist <span data-bind="deadlineClock"></span></span></div>
+          </div>
+
+          <div class="queue-card">
+            <div>
+              <span class="queue-card__label">Din køplass</span>
+              <strong class="queue-card__value" data-bind="queuePosition"></strong>
+            </div>
+            <p>Regnet fra <span data-bind="queueSince"></span>, da du meldte interesse. Den gjelder hele prosjektet.</p>
+          </div>
+
+          <a class="btn btn-primary btn-block" href="start.html" data-project-link>Åpne boligvelgeren</a>
+          <p class="fineprint">Personlig lenke. Ingen innlogging før du signerer kontrakt.</p>
+
+          <p class="mail-sign">Hilsen<br>EIER</p>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <script src="xlsx-reader.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

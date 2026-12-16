@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leilighet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="is-loading" data-page="leilighet">
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="start.html">EIER</a>
+      <ol class="stepper" aria-label="Fremdrift">
+        <li class="is-active" aria-current="step">Velg</li>
+        <li>Sammenlign</li>
+        <li>Ranger</li>
+        <li>Send</li>
+      </ol>
+    </div>
+  </header>
+
+  <!-- 04 - Leilighet -->
+  <main class="container page" id="detail-page">
+    <a class="back-link" id="d-back" href="velg.html">← Tilbake</a>
+    <h1 class="page-title" id="d-title" style="margin-bottom: var(--space-3)"></h1>
+    <ul class="tags" id="d-tags" style="margin-bottom: var(--space-5)"></ul>
+
+    <div class="two-col">
+      <div class="stack">
+        <img class="detail-photo" id="d-photo" alt="">
+
+        <section class="floorplan" aria-label="Plassering i bygget">
+          <div class="floorplan__grid" id="floorplan"></div>
+          <p class="floorplan__hint">Favorittene dine er merket. Trykk på en av dem for å bytte.</p>
+        </section>
+
+        <section class="card sun" id="sun-card">
+          <div class="sun__head">
+            <h2 id="sun-status"></h2>
+            <span class="sun__time" id="sun-time"></span>
+          </div>
+          <p class="sun__label" id="sun-detail"></p>
+          <label class="visually-hidden" for="sun-slider">Tid på dagen</label>
+          <input type="range" id="sun-slider" min="6" max="22" value="12" step="1">
+          <div class="sun__bar" aria-hidden="true"><span class="sun__bar-fill" id="sun-bar"></span></div>
+          <p class="sun__summary" id="sun-summary"></p>
+          <div class="toggle">
+            <button type="button" class="is-active" aria-pressed="true" data-season="sommer">Sommer</button>
+            <button type="button" aria-pressed="false" data-season="vinter">Vinter</button>
+          </div>
+        </section>
+
+        <section class="card" id="d-others-card">
+          <h2 style="margin-bottom: var(--space-3)">Andre favoritter</h2>
+          <div class="others" id="d-others"></div>
+        </section>
+      </div>
+
+      <div class="stack">
+        <section class="card">
+          <div class="price-rows">
+            <div class="price-row"><span>Anslått markedspris</span><strong id="d-market"></strong></div>
+            <div class="price-row"><span>Din pris</span><strong id="d-price"></strong></div>
+            <div class="price-row price-row--save"><span>Du sparer</span><strong id="d-save"></strong></div>
+            <div class="breakdown">
+              <div class="breakdown__row"><span>· Ingen megler</span><strong id="d-broker"></strong></div>
+              <div class="breakdown__row"><span>· Ingen utbyggermargin</span><strong id="d-margin"></strong></div>
+            </div>
+          </div>
+          <button class="link-btn link-arrow" type="button" data-open="regn">Hvorfor er prisen lavere? Slik regner vi →</button>
+        </section>
+
+        <section class="card">
+          <h2 style="margin-bottom: var(--space-3)">Detaljer</h2>
+          <dl class="details details--six" id="d-details"></dl>
+          <p class="details-note">Grønt = best av favorittene dine</p>
+        </section>
+
+        <section class="card">
+          <div class="card__head"><h2>Nærområdet</h2><span>Gangtid</span></div>
+          <ul class="places" id="d-nearby"></ul>
+          <a class="link-arrow" href="naeromrade.html">Se hele nærområdet på kart →</a>
+        </section>
+
+        <a class="btn btn-primary btn-block" id="d-compare" href="sammenlign.html">Legg til sammenligning</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="xlsx-reader.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sammenlign favoritter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="is-loading" data-page="sammenlign">
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="start.html">EIER</a>
+      <ol class="stepper" aria-label="Fremdrift">
+        <li class="is-done">Velg</li>
+        <li class="is-active" aria-current="step">Sammenlign</li>
+        <li>Ranger</li>
+        <li>Send</li>
+      </ol>
+    </div>
+  </header>
+
+  <!-- 06 - Sammenlign favoritter -->
+  <main class="container page">
+    <a class="back-link" href="velg.html" data-back>← Tilbake</a>
+    <h1 class="page-title">Sammenlign favorittene</h1>
+    <p class="page-sub" id="compare-sub"></p>
+
+    <div id="compare-wrap">
+      <div class="compare-frame">
+        <div class="compare-scroll" id="compare-scroll" role="region" aria-label="Sammenligning av favorittene">
+          <table class="compare">
+            <thead id="compare-head"></thead>
+            <tbody id="compare-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="compare-foot">
+        <p>Grønt = best på det punktet. <span id="compare-hint" hidden>Dra eller rull sidelengs for å se alle.</span></p>
+        <a class="btn btn-primary" href="ranger.html">Ranger favorittene</a>
+      </div>
+    </div>
+
+    <div class="card empty-card" id="compare-empty" hidden>
+      <h2>Du har ingen favoritter ennå</h2>
+      <p>Trykk ❤ på leilighetene du liker, så kan du sammenligne dem her.</p>
+      <a class="link-arrow" href="velg.html">Velg leiligheter →</a>
+    </div>
+  </main>
+
+  <script src="xlsx-reader.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

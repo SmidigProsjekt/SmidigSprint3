@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slik signerer du</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="is-loading" data-page="signering">
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="start.html">EIER</a>
+    </div>
+  </header>
+
+  <!-- 10 - Slik signerer du med BankID -->
+  <main class="container page">
+    <a class="back-link" href="kvittering.html">← Status</a>
+    <h1 class="page-title">Slik signerer du kontrakten</h1>
+    <p class="page-sub">Etter fordelingen. Det tar ca. 5 minutter.</p>
+
+    <div class="two-col">
+      <div class="stack">
+        <div class="note note--green">
+          <dl class="when-where">
+            <dt>Når</dt><dd>Innen <span data-bind="contractBy"></span>, etter at du har takket ja til tilbudet.</dd>
+            <dt>Hvor</dt><dd>Her i Boligvelgeren. Gå inn selv via eier.no eller appen.</dd>
+          </dl>
+        </div>
+        <ol class="steps steps--white">
+          <li><span class="steps__num">1</span><div><h3>Du får tilbudet</h3><p>Du får beskjed på SMS og e-post fra EIER.</p></div></li>
+          <li><span class="steps__num">2</span><div><h3>Les kontrakten</h3><p>Leilighet, pris og betalingsplan står samlet på én side.</p></div></li>
+          <li><span class="steps__num">3</span><div><h3>Signer med BankID</h3><p>Du bekrefter med BankID, og kontrakten er signert.</p></div></li>
+        </ol>
+      </div>
+
+      <div class="stack">
+        <div class="note note--warm">
+          <strong>Slik vet du at det er ekte</strong>
+          <p>EIER ber aldri om BankID-koden din på telefon, SMS eller e-post. Åpne Boligvelgeren selv via eier.no eller appen, ikke via lenker du ikke venter på. Er du i tvil, ring oss.</p>
+        </div>
+        <a class="btn btn-primary btn-block" href="kvittering.html">Tilbake til status</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="xlsx-reader.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

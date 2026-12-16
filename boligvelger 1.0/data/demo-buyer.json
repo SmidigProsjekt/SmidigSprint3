@@ -1,0 +1,34 @@
+{
+  "_note": "Demo-kjøper for prototypen. I en ekte løsning kommer dette fra innlogget kjøper via et API, ikke fra en fil. «aheadWithSameFirstChoice» er hvor mange foran i køen som har leiligheten som førstevalg.",
+  "firstName": "Ida",
+  "projectId": "lilleby-hage",
+  "queuePosition": 12,
+  "registeredAt": "2026-09-03",
+  "invitedAt": "2026-12-01T09:41",
+  "aheadWithSameFirstChoice": {
+    "A-101": 2,
+    "A-102": 1,
+    "A-103": 0,
+    "A-104": 1,
+    "A-201": 1,
+    "A-202": 0,
+    "A-203": 3,
+    "A-204": 2,
+    "A-301": 0,
+    "A-302": 3,
+    "A-303": 0,
+    "A-304": 1,
+    "A-401": 3,
+    "A-402": 2,
+    "A-403": 1,
+    "A-404": 0,
+    "A-501": 2,
+    "A-502": 1,
+    "A-503": 0,
+    "A-504": 3
+  },
+  "submission": {
+    "submittedAt": "2026-12-01T10:42",
+    "reference": "EIER-8F3K-12"
+  }
+}
